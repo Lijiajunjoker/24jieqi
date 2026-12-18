@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="二十四节气主题网站：认识春生夏长、秋收冬藏的时间智慧，含节气速查表、今日节气、节气生活与留言板。">
+  <meta name="keywords" content="二十四节气,传统文化,HTML5,CSS3,JavaScript">
+  <title>二十四节气 · 中国人的时间智慧</title>
+  <!-- 全站外部样式表，保证四个页面外观统一 -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">节</span>
+        <span class="brand-text">二十四节气<small>二十四节气主题网站</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      <nav aria-label="全站导航">
+        <ul class="nav-list" id="site-nav">
+          <li><a href="index.html" aria-current="page">首页</a></li>
+          <li><a href="jieqi.html">节气详解</a></li>
+          <li><a href="life.html">节气生活</a></li>
+          <li><a href="liuyan.html">留言板</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== 首屏 ===== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>二十四节气<br><span>中国人的时间智慧</span></h1>
+          <p class="hero-lead">
+            春雨惊春清谷天，夏满芒夏暑相连，秋处露秋寒霜降，冬雪雪冬小大寒。
+            二十四节气是古人观察太阳周年运动总结出的时间坐标，指导着农耕、饮食与生活，
+            也在今天提醒我们：顺时而作，不误光阴。
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="jieqi.html">查看全部节气</a>
+            <a class="btn btn-ghost" href="liuyan.html">写下你的节气记忆</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/hero.svg" width="500" height="502"
+               alt="四季轮盘图：中心是“节气”二字，四周分别是春花、夏日、秋叶与冬雪">
+          <figcaption>四季轮盘 · 中心为“节气”，四角为春夏秋冬</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 四季简介 ===== -->
+    <section class="section" id="seasons">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">四季流转</span>
+          <h2>一年四季，各有各的脾气</h2>
+          <p>每个季节包含六个节气，从“立”开始，到“分”“至”转折，再到“暑”“寒”收束，周而复始。</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/chun.svg" alt="春日山丘上桃花初绽，花瓣随风飘落" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">2月—4月</span>
+              <h3>春 · 生</h3>
+              <p>立春、雨水、惊蛰、春分、清明、谷雨。东风解冻，万物萌发，是一年的开头。</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/xia.svg" alt="夏日荷塘，荷叶田田，蜻蜓立于枝头" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">5月—7月</span>
+              <h3>夏 · 长</h3>
+              <p>立夏、小满、芒种、夏至、小暑、大暑。阳光充足，雨水丰沛，作物生长最快。</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/qiu.svg" alt="秋日层叠的山峦与飘落的红叶" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">8月—10月</span>
+              <h3>秋 · 收</h3>
+              <p>立秋、处暑、白露、秋分、寒露、霜降。昼夜温差加大，五谷成熟，瓜果飘香。</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/dong.svg" alt="冬日雪后寂静的山丘与积雪的树枝" loading="lazy">
+            <div class="card-body">
+              <span class="card-tag">11月—1月</span>
+              <h3>冬 · 藏</h3>
+              <p>立冬、小雪、大雪、冬至、小寒、大寒。万物收藏，养精蓄锐，静待来年。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 节气速查表 ===== -->
+    <section class="section" id="table">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">速查表</span>
+          <h2>二十四节气速查表</h2>
+          <p>日期为常见公历区间，每年相差 1—2 天；三候与习俗可对照<a href="jieqi.html">节气详解</a>阅读。</p>
+        </div>
+        <p class="scroll-hint">表格可左右滑动查看完整内容。</p>
+        <div class="table-wrap">
+          <table>
+            <caption>表 1-1　二十四节气一览（按公历时间排序）</caption>
+            <thead>
+              <tr>
+                <th scope="col">节气</th>
+                <th scope="col">季节</th>
+                <th scope="col">公历日期</th>
+                <th scope="col">三候</th>
+                <th scope="col">常见习俗</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="td-term">立春</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>2月3—5日</td>
+          <td>东风解冻，蛰虫始振，鱼陟负冰</td>
+          <td>吃春饼“咬春”、鞭打春牛</td>
+        </tr>
+        <tr>
+          <td class="td-term">雨水</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>2月18—20日</td>
+          <td>獭祭鱼，候雁北，草木萌动</td>
+          <td>回娘家、占稻色</td>
+        </tr>
+        <tr>
+          <td class="td-term">惊蛰</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>3月5—7日</td>
+          <td>桃始华，仓庚鸣，鹰化为鸠</td>
+          <td>吃梨、蒙鼓皮</td>
+        </tr>
+        <tr>
+          <td class="td-term">春分</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>3月20—22日</td>
+          <td>玄鸟至，雷乃发声，始电</td>
+          <td>竖蛋、吃春菜</td>
+        </tr>
+        <tr>
+          <td class="td-term">清明</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>4月4—6日</td>
+          <td>桐始华，田鼠化为鴽，虹始见</td>
+          <td>扫墓祭祖、踏青插柳</td>
+        </tr>
+        <tr>
+          <td class="td-term">谷雨</td>
+          <td class="td-season"><span class="tag tag-spring">春</span></td>
+          <td>4月19—21日</td>
+          <td>萍始生，鸣鸠拂其羽，戴胜降于桑</td>
+          <td>喝谷雨茶、赏牡丹</td>
+        </tr>
+        <tr>
+          <td class="td-term">立夏</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>5月5—7日</td>
+          <td>蝼蝈鸣，蚯蚓出，王瓜生</td>
+          <td>称人、吃立夏蛋</td>
+        </tr>
+        <tr>
+          <td class="td-term">小满</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>5月20—22日</td>
+          <td>苦菜秀，靡草死，麦秋至</td>
+          <td>祭车神、抢水</td>
+        </tr>
+        <tr>
+          <td class="td-term">芒种</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>6月5—7日</td>
+          <td>螳螂生，鵙始鸣，反舌无声</td>
+          <td>送花神、煮梅</td>
+        </tr>
+        <tr>
+          <td class="td-term">夏至</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>6月21—22日</td>
+          <td>鹿角解，蜩始鸣，半夏生</td>
+          <td>吃面、祭地</td>
+        </tr>
+        <tr>
+          <td class="td-term">小暑</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>7月6—8日</td>
+          <td>温风至，蟋蟀居宇，鹰始鸷</td>
+          <td>食新米、晒伏</td>
+        </tr>
+        <tr>
+          <td class="td-term">大暑</td>
+          <td class="td-season"><span class="tag tag-summer">夏</span></td>
+          <td>7月22—24日</td>
+          <td>腐草为萤，土润溽暑，大雨时行</td>
+          <td>饮伏茶、晒姜</td>
+        </tr>
+        <tr>
+          <td class="td-term">立秋</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>8月7—9日</td>
+          <td>凉风至，白露生，寒蝉鸣</td>
+          <td>贴秋膘、啃秋</td>
+        </tr>
+        <tr>
+          <td class="td-term">处暑</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>8月22—24日</td>
+          <td>鹰乃祭鸟，天地始肃，禾乃登</td>
+          <td>开渔节、放河灯</td>
+        </tr>
+        <tr>
+          <td class="td-term">白露</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>9月7—9日</td>
+          <td>鸿雁来，玄鸟归，群鸟养羞</td>
+          <td>收清露、饮白露茶</td>
+        </tr>
+        <tr>
+          <td class="td-term">秋分</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>9月22—24日</td>
+          <td>雷始收声，蛰虫坯户，水始涸</td>
+          <td>祭月、竖蛋</td>
+        </tr>
+        <tr>
+          <td class="td-term">寒露</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>10月8—9日</td>
+          <td>鸿雁来宾，雀入大水为蛤，菊有黄华</td>
+          <td>登高、赏菊</td>
+        </tr>
+        <tr>
+          <td class="td-term">霜降</td>
+          <td class="td-season"><span class="tag tag-autumn">秋</span></td>
+          <td>10月23—24日</td>
+          <td>豺乃祭兽，草木黄落，蛰虫咸俯</td>
+          <td>吃柿子、进补</td>
+        </tr>
+        <tr>
+          <td class="td-term">立冬</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>11月7—8日</td>
+          <td>水始冰，地始冻，雉入大水为蜃</td>
+          <td>补冬、吃饺子</td>
+        </tr>
+        <tr>
+          <td class="td-term">小雪</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>11月22—23日</td>
+          <td>虹藏不见，天气上升，闭塞成冬</td>
+          <td>腌菜、晒鱼干</td>
+        </tr>
+        <tr>
+          <td class="td-term">大雪</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>12月6—8日</td>
+          <td>鹖鴠不鸣，虎始交，荔挺出</td>
+          <td>封河、藏冰</td>
+        </tr>
+        <tr>
+          <td class="td-term">冬至</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>12月21—23日</td>
+          <td>蚯蚓结，麋角解，水泉动</td>
+          <td>吃饺子、汤圆，祭祖</td>
+        </tr>
+        <tr>
+          <td class="td-term">小寒</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>1月5—7日</td>
+          <td>雁北乡，鹊始巢，雉始雊</td>
+          <td>吃腊八粥、探梅</td>
+        </tr>
+        <tr>
+          <td class="td-term">大寒</td>
+          <td class="td-season"><span class="tag tag-winter">冬</span></td>
+          <td>1月20—21日</td>
+          <td>鸡始乳，征鸟厉疾，水泽腹坚</td>
+          <td>除旧饰新、备年货</td>
+        </tr>
+            </tbody>
+          </table>
+        </div>
+              </div>
+    </section>
+
+    <!-- ===== 今日节气 ===== -->
+    <section class="section" id="today">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">此时此刻</span>
+          <h2>今日节气</h2>
+          <p>由 JavaScript 按当天日期自动判断，刷新即可看到当前节气；下面的谚语可随机抽取。</p>
+        </div>
+        <div class="today">
+          <div id="today-box" aria-live="polite">
+            <p class="today-name">加载中……</p>
+            <p class="today-meta">正在读取系统日期</p>
+          </div>
+          <div>
+            <blockquote>节气不只是日期，它是一句提醒：该翻地了，该添衣了，该回家吃碗热面了。</blockquote>
+            <p class="proverb" id="proverb-text" aria-live="polite">点击下方按钮，随机抽一句节气谚语。</p>
+            <button class="btn" type="button" id="proverb-btn">随机一句谚语</button>
+            <p class="visitor-line" id="visitor-line"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 音频 ===== -->
+    <section class="section" id="media">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">听 · 节气</span>
+          <h2>一段五声音阶的风铃声</h2>
+          <p>使用 <code>&lt;audio&gt;</code> 标签嵌入本地音频文件，控件由浏览器原生提供，无需任何插件。</p>
+        </div>
+        <div class="media-grid">
+          <div class="media-card">
+            <audio controls preload="none" src="audio/jieqi-chime.wav">
+              你的浏览器不支持 audio 标签，请更换现代浏览器。
+            </audio>
+            <p>宫、商、角、徵、羽五个音，取自中国传统五声音阶；很适合在写作业时当背景音。</p>
+          </div>
+          <div class="media-card">
+            <h3>关于声音与节气</h3>
+            <p>古人把风声、雨声、虫鸣当作节气的“报时器”：惊蛰听雷，夏至听蝉，秋分听雁。</p>
+            <ul>
+              <li>立春：东风解冻，风声变软；</li>
+              <li>夏至：蜩始鸣，蝉声初起；</li>
+              <li>霜降：草木黄落，风声渐紧；</li>
+              <li>冬至：水泉动，冰下有细流声。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p><strong>二十四节气主题网站</strong></p>
+        <p>课程作品 · 用 HTML5 + CSS3 + JavaScript 手写完成</p>
+        <p><small>内容参考：二十四节气常识性资料，仅用于课程作业展示。</small></p>
+      </div>
+      <div>
+        <p><a href="index.html">首页</a> · <a href="jieqi.html">节气详解</a> · <a href="life.html">节气生活</a> · <a href="liuyan.html">留言板</a></p>
+        <p><small>© <span id="year">2026</span> 二十四节气主题网站 · 像素与文字均为本站原创</small></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 先引入数据，再引入逻辑脚本 -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

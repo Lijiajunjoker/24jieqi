@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="二十四节气详解：按季节浏览二十四节气的日期、三候、含义与习俗。">
+  <title>节气详解 · 二十四节气主题网站</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">节</span>
+        <span class="brand-text">二十四节气<small>二十四节气主题网站</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      <nav aria-label="全站导航">
+        <ul class="nav-list" id="site-nav">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="jieqi.html" aria-current="page">节气详解</a></li>
+          <li><a href="life.html">节气生活</a></li>
+          <li><a href="liuyan.html">留言板</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">逐个认识</span>
+          <h1>二十四节气详解</h1>
+          <p>二十四节气是把太阳周年运动轨迹等分成 24 段，太阳黄经每移动 15° 为一个节气。
+             下面可以按季节筛选，点击按钮即可只看某一季的六个节气。</p>
+        </div>
+
+        <!-- 筛选按钮：data-season 用于 JS 过滤，aria-pressed 表示当前选中状态 -->
+        <div class="filters" role="group" aria-label="按季节筛选节气">
+          <button class="filter-btn" type="button" data-season="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" type="button" data-season="spring" aria-pressed="false">春</button>
+          <button class="filter-btn" type="button" data-season="summer" aria-pressed="false">夏</button>
+          <button class="filter-btn" type="button" data-season="autumn" aria-pressed="false">秋</button>
+          <button class="filter-btn" type="button" data-season="winter" aria-pressed="false">冬</button>
+        </div>
+
+        <div class="term-grid" id="term-grid">
+          <article class="term" data-season="spring">
+            <div class="term-top">
+            <h3 class="term-name">立春</h3>
+            <span class="term-date">2月3—5日</span>
+        </div>
+      <p class="term-hou">三候：东风解冻，蛰虫始振，鱼陟负冰</p>
+      <p class="term-text">春季的第一个节气，东风送暖，大地开始解冻，万物闭藏的冬季即将过去。</p>
+      <p class="term-custom">习俗：吃春饼“咬春”、鞭打春牛</p>
+    </article>
+    <article class="term" data-season="spring">
+      <div class="term-top">
+        <h3 class="term-name">雨水</h3>
+        <span class="term-date">2月18—20日</span>
+      </div>
+      <p class="term-hou">三候：獭祭鱼，候雁北，草木萌动</p>
+      <p class="term-text">降水形式由雪转为雨，雨量渐增，草木随着大地阳气的升发开始萌动。</p>
+      <p class="term-custom">习俗：回娘家、占稻色</p>
+    </article>
+    <article class="term" data-season="spring">
+      <div class="term-top">
+        <h3 class="term-name">惊蛰</h3>
+        <span class="term-date">3月5—7日</span>
+      </div>
+      <p class="term-hou">三候：桃始华，仓庚鸣，鹰化为鸠</p>
+      <p class="term-text">春雷始鸣，惊醒蛰伏于地下越冬的蛰虫，正是春耕开始之时。</p>
+      <p class="term-custom">习俗：吃梨、蒙鼓皮</p>
+    </article>
+    <article class="term" data-season="spring">
+      <div class="term-top">
+        <h3 class="term-name">春分</h3>
+        <span class="term-date">3月20—22日</span>
+      </div>
+      <p class="term-hou">三候：玄鸟至，雷乃发声，始电</p>
+      <p class="term-text">太阳直射赤道，昼夜几乎相等，燕子归来，百花盛开。</p>
+      <p class="term-custom">习俗：竖蛋、吃春菜</p>
+    </article>
+    <article class="term" data-season="spring">
+      <div class="term-top">
+        <h3 class="term-name">清明</h3>
+        <span class="term-date">4月4—6日</span>
+      </div>
+      <p class="term-hou">三候：桐始华，田鼠化为鴽，虹始见</p>
+      <p class="term-text">气清景明，万物皆显，既是节气也是传统节日。</p>
+      <p class="term-custom">习俗：扫墓祭祖、踏青插柳</p>
+    </article>
+    <article class="term" data-season="spring">
+      <div class="term-top">
+        <h3 class="term-name">谷雨</h3>
+        <span class="term-date">4月19—21日</span>
+      </div>
+      <p class="term-hou">三候：萍始生，鸣鸠拂其羽，戴胜降于桑</p>
+      <p class="term-text">雨生百谷，降水明显增多，田中秧苗初插、作物新种。</p>
+      <p class="term-custom">习俗：喝谷雨茶、赏牡丹</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">立夏</h3>
+        <span class="term-date">5月5—7日</span>
+      </div>
+      <p class="term-hou">三候：蝼蝈鸣，蚯蚓出，王瓜生</p>
+      <p class="term-text">夏季的第一个节气，万物至此皆长大，炎热即将来临。</p>
+      <p class="term-custom">习俗：称人、吃立夏蛋</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">小满</h3>
+        <span class="term-date">5月20—22日</span>
+      </div>
+      <p class="term-hou">三候：苦菜秀，靡草死，麦秋至</p>
+      <p class="term-text">北方麦粒渐满而未成熟，南方雨水渐盛，江河易满。</p>
+      <p class="term-custom">习俗：祭车神、抢水</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">芒种</h3>
+        <span class="term-date">6月5—7日</span>
+      </div>
+      <p class="term-hou">三候：螳螂生，鵙始鸣，反舌无声</p>
+      <p class="term-text">有芒之谷可种，麦收稻种两头忙，是一年最忙的农时。</p>
+      <p class="term-custom">习俗：送花神、煮梅</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">夏至</h3>
+        <span class="term-date">6月21—22日</span>
+      </div>
+      <p class="term-hou">三候：鹿角解，蜩始鸣，半夏生</p>
+      <p class="term-text">太阳直射北回归线，北半球白昼最长，阳气盛极而阴气始生。</p>
+      <p class="term-custom">习俗：吃面、祭地</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">小暑</h3>
+        <span class="term-date">7月6—8日</span>
+      </div>
+      <p class="term-hou">三候：温风至，蟋蟀居宇，鹰始鸷</p>
+      <p class="term-text">暑气初至，尚未达到最热，田野里的蟋蟀躲到庭院墙角避暑。</p>
+      <p class="term-custom">习俗：食新米、晒伏</p>
+    </article>
+    <article class="term" data-season="summer">
+      <div class="term-top">
+        <h3 class="term-name">大暑</h3>
+        <span class="term-date">7月22—24日</span>
+      </div>
+      <p class="term-hou">三候：腐草为萤，土润溽暑，大雨时行</p>
+      <p class="term-text">一年中最热的时期，湿热交蒸，雷雨频繁，庄稼生长最快。</p>
+      <p class="term-custom">习俗：饮伏茶、晒姜</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">立秋</h3>
+        <span class="term-date">8月7—9日</span>
+      </div>
+      <p class="term-hou">三候：凉风至，白露生，寒蝉鸣</p>
+      <p class="term-text">秋季的开始，暑去凉来，梧桐落叶报秋，但仍有“秋老虎”。</p>
+      <p class="term-custom">习俗：贴秋膘、啃秋</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">处暑</h3>
+        <span class="term-date">8月22—24日</span>
+      </div>
+      <p class="term-hou">三候：鹰乃祭鸟，天地始肃，禾乃登</p>
+      <p class="term-text">“处”是终止之意，暑气至此而止，秋意渐浓。</p>
+      <p class="term-custom">习俗：开渔节、放河灯</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">白露</h3>
+        <span class="term-date">9月7—9日</span>
+      </div>
+      <p class="term-hou">三候：鸿雁来，玄鸟归，群鸟养羞</p>
+      <p class="term-text">昼夜温差加大，清晨水汽凝结成露，故名白露。</p>
+      <p class="term-custom">习俗：收清露、饮白露茶</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">秋分</h3>
+        <span class="term-date">9月22—24日</span>
+      </div>
+      <p class="term-hou">三候：雷始收声，蛰虫坯户，水始涸</p>
+      <p class="term-text">太阳再次直射赤道，昼夜平分，自此昼短夜长。</p>
+      <p class="term-custom">习俗：祭月、竖蛋</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">寒露</h3>
+        <span class="term-date">10月8—9日</span>
+      </div>
+      <p class="term-hou">三候：鸿雁来宾，雀入大水为蛤，菊有黄华</p>
+      <p class="term-text">露水增多，气温更低，将凝结成霜，是深秋的节令。</p>
+      <p class="term-custom">习俗：登高、赏菊</p>
+    </article>
+    <article class="term" data-season="autumn">
+      <div class="term-top">
+        <h3 class="term-name">霜降</h3>
+        <span class="term-date">10月23—24日</span>
+      </div>
+      <p class="term-hou">三候：豺乃祭兽，草木黄落，蛰虫咸俯</p>
+      <p class="term-text">露结为霜，草木黄落，是秋季到冬季的过渡节气。</p>
+      <p class="term-custom">习俗：吃柿子、进补</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">立冬</h3>
+        <span class="term-date">11月7—8日</span>
+      </div>
+      <p class="term-hou">三候：水始冰，地始冻，雉入大水为蜃</p>
+      <p class="term-text">冬季的开始，万物收藏，规避寒冷，农事进入休整期。</p>
+      <p class="term-custom">习俗：补冬、吃饺子</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">小雪</h3>
+        <span class="term-date">11月22—23日</span>
+      </div>
+      <p class="term-hou">三候：虹藏不见，天气上升，闭塞成冬</p>
+      <p class="term-text">气温下降，开始降雪但雪量不大，天地闭塞转入严冬。</p>
+      <p class="term-custom">习俗：腌菜、晒鱼干</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">大雪</h3>
+        <span class="term-date">12月6—8日</span>
+      </div>
+      <p class="term-hou">三候：鹖鴠不鸣，虎始交，荔挺出</p>
+      <p class="term-text">降雪可能性更大，河面封冻，仲冬时节正式开始。</p>
+      <p class="term-custom">习俗：封河、藏冰</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">冬至</h3>
+        <span class="term-date">12月21—23日</span>
+      </div>
+      <p class="term-hou">三候：蚯蚓结，麋角解，水泉动</p>
+      <p class="term-text">太阳直射南回归线，北半球白昼最短，数九寒天自此始。</p>
+      <p class="term-custom">习俗：吃饺子、汤圆，祭祖</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">小寒</h3>
+        <span class="term-date">1月5—7日</span>
+      </div>
+      <p class="term-hou">三候：雁北乡，鹊始巢，雉始雊</p>
+      <p class="term-text">天气渐寒尚未大冷，但“小寒胜大寒”，常是一年最冷时。</p>
+      <p class="term-custom">习俗：吃腊八粥、探梅</p>
+    </article>
+    <article class="term" data-season="winter">
+      <div class="term-top">
+        <h3 class="term-name">大寒</h3>
+        <span class="term-date">1月20—21日</span>
+      </div>
+      <p class="term-hou">三候：鸡始乳，征鸟厉疾，水泽腹坚</p>
+      <p class="term-text">一年中最冷的时期，寒极而暖生，新春已在眼前。</p>
+      <p class="term-custom">习俗：除旧饰新、备年货</p>
+    </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap media-grid">
+        <div class="media-card">
+          <h3>节气是怎么算出来的</h3>
+          <p>地球绕太阳公转一周约为 365 天，古人把黄道等分 24 份，每份约 15 天。
+             节气日期在公历上比较固定，所以有“上半年六廿一、下半年八廿三”的说法。</p>
+          <ol>
+            <li><strong>“立”</strong>：四季的开始，如立春、立夏；</li>
+            <li><strong>“分”“至”</strong>：昼夜平分与极值，如春分、冬至；</li>
+            <li><strong>“暑”“寒”</strong>：气温的盛衰，如大暑、大寒；</li>
+            <li><strong>“雨”“露”“霜”“雪”</strong>：降水与凝结的形态。</li>
+          </ol>
+        </div>
+        <div class="media-card">
+          <h3>三候是什么</h3>
+          <p>每个节气又分三候，每候五天，用动植物的变化描述气候，例如惊蛰“桃始华，仓庚鸣”。
+             七十二候是古人写给一年的观察笔记。</p>
+          <blockquote>“东风解冻，蛰虫始振，鱼陟负冰。”——立春三候</blockquote>
+          <p>想看看每个节气该怎么吃、怎么过？请看<a href="life.html">节气生活</a>。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p><strong>二十四节气主题网站</strong></p>
+        <p>课程作品 · 用 HTML5 + CSS3 + JavaScript 手写完成</p>
+      </div>
+      <div>
+        <p><a href="index.html">首页</a> · <a href="jieqi.html">节气详解</a> · <a href="life.html">节气生活</a> · <a href="liuyan.html">留言板</a></p>
+        <p><small>© <span id="year">2026</span> 二十四节气主题网站</small></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

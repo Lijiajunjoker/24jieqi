@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="二十四节气主题网站留言板：填写节气登记表，信息保存在你的浏览器本地。">
+  <title>留言板 · 二十四节气主题网站</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">节</span>
+        <span class="brand-text">二十四节气<small>二十四节气主题网站</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      <nav aria-label="全站导航">
+        <ul class="nav-list" id="site-nav">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="jieqi.html">节气详解</a></li>
+          <li><a href="life.html">节气生活</a></li>
+          <li><a href="liuyan.html" aria-current="page">留言板</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">留下你的节气</span>
+          <h1>节气登记与留言</h1>
+          <p>表单信息<strong>只保存在你自己的浏览器里</strong>，不会上传到任何服务器；
+             刷新或下次打开仍然有效，方便看到“记住昵称”“访问次数”的效果。</p>
+        </div>
+
+        <div class="form-layout">
+          <!-- ===== 表单 ===== -->
+          <form class="form-card" id="msg-form" novalidate>
+            <div class="field">
+              <label for="nickname">昵称 <span aria-hidden="true">*</span></label>
+              <p class="hint">2—10 个字符，会记在本机，下次自动带出。</p>
+              <input type="text" id="nickname" name="nickname" required
+                     minlength="2" maxlength="10" placeholder="例如：谷雨" autocomplete="nickname">
+              <span class="error" id="nickname-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="email">邮箱 <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="name@example.com">
+                <span class="error" id="email-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="phone">手机（选填）</label>
+                <input type="tel" id="phone" name="phone" pattern="1[3-9][0-9]{9}"
+                       placeholder="11 位手机号">
+                <span class="error" id="phone-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="fav-term">最喜欢的节气</label>
+                <p class="hint">输入时可从联想列表里选，也可以自己写。</p>
+                <!-- datalist 提供输入联想（HTML5 新增表单元素） -->
+                <input type="text" id="fav-term" name="fav-term" list="term-options"
+                       placeholder="例如：白露">
+                <datalist id="term-options">
+                  <option value="立春"></option>
+                  <option value="雨水"></option>
+                  <option value="惊蛰"></option>
+                  <option value="春分"></option>
+                  <option value="清明"></option>
+                  <option value="谷雨"></option>
+                  <option value="立夏"></option>
+                  <option value="小满"></option>
+                  <option value="芒种"></option>
+                  <option value="夏至"></option>
+                  <option value="小暑"></option>
+                  <option value="大暑"></option>
+                  <option value="立秋"></option>
+                  <option value="处暑"></option>
+                  <option value="白露"></option>
+                  <option value="秋分"></option>
+                  <option value="寒露"></option>
+                  <option value="霜降"></option>
+                  <option value="立冬"></option>
+                  <option value="小雪"></option>
+                  <option value="大雪"></option>
+                  <option value="冬至"></option>
+                  <option value="小寒"></option>
+                  <option value="大寒"></option>
+                </datalist>
+              </div>
+              <div class="field">
+                <label for="season">喜欢的季节 <span aria-hidden="true">*</span></label>
+                <select id="season" name="season" required>
+                  <option value="">请选择</option>
+                  <option value="春">春</option>
+                  <option value="夏">夏</option>
+                  <option value="秋">秋</option>
+                  <option value="冬">冬</option>
+                </select>
+                <span class="error" id="season-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="satisfaction">本站体验打分</label>
+                <div class="range-line">
+                  <input type="range" id="satisfaction" name="satisfaction"
+                         min="1" max="5" step="1" value="4">
+                  <!-- output 显示当前分值（HTML5 新增表单元素） -->
+                  <output id="satisfaction-out" for="satisfaction">4 星</output>
+                </div>
+              </div>
+              <div class="field">
+                <label for="fav-color">你心中的节气颜色</label>
+                <div class="range-line">
+                  <input type="color" id="fav-color" name="fav-color" value="#a63d2e">
+                  <output id="color-preview" for="fav-color">#a63d2e</output>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">留言 <span aria-hidden="true">*</span></label>
+              <p class="hint">10—200 字，写一句你和节气的故事。</p>
+              <textarea id="message" name="message" required minlength="10" maxlength="200"
+                        placeholder="例如：去年冬至和家人一起包饺子……"></textarea>
+              <p class="hint"><span id="char-count">0 / 200</span></p>
+              <span class="error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field checkbox-line">
+              <input type="checkbox" id="agree" name="agree">
+              <label for="agree">我同意以上信息仅保存在本机浏览器中（不上传服务器）。</label>
+            </div>
+            <span class="error" id="agree-error" aria-live="polite"></span>
+
+            <div class="form-actions">
+              <button class="btn" type="submit">保存并提交</button>
+              <button class="btn btn-ghost" type="button" id="clear-btn">清空本地记录</button>
+              <span class="form-msg" id="form-msg" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <!-- ===== 侧栏：本地数据 ===== -->
+          <aside aria-label="本机保存的信息">
+            <div class="aside-card">
+              <h3>本机信息</h3>
+              <p class="stat"><span>昵称</span><strong id="stat-nick">访客</strong></p>
+              <p class="stat"><span>已存留言</span><strong id="stat-messages">0</strong></p>
+              <p>以上数据来自 <code>localStorage</code>，换个浏览器或清空缓存就会消失。</p>
+            </div>
+
+            <div class="aside-card">
+              <h3>留言墙</h3>
+              <ul class="msg-wall" id="msg-wall"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p><strong>二十四节气主题网站</strong></p>
+        <p>课程作品 · 用 HTML5 + CSS3 + JavaScript 手写完成</p>
+      </div>
+      <div>
+        <p><a href="index.html">首页</a> · <a href="jieqi.html">节气详解</a> · <a href="life.html">节气生活</a> · <a href="liuyan.html">留言板</a></p>
+        <p><small>© <span id="year">2026</span> 二十四节气主题网站</small></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
